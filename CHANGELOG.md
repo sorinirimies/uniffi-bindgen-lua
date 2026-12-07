@@ -4,6 +4,21 @@ All notable changes to this project are documented here. It is generated from
 [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org) — do not edit it by hand.
 
+## [0.2.1](https://github.com/sorinirimies/uniffi-bindgen-lua/compare/v0.2.0...v0.2.1) — 2026-12-07
+
+### 📦 Dependencies
+
+- Nightly cargo update 2026-12-05 ([`e6e5f4c`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/e6e5f4c4f3c62661f6900aa17cbfda8e10840059))
+- Nightly cargo update 2026-12-03 ([`9ded278`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/9ded278d109bd98fab7aca34a2defc444530a922))
+- Nightly cargo update 2026-11-27 ([`2042fc3`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/2042fc3928266758db0db622718abfd8dbb05cba))
+- Nightly cargo update 2026-11-26 ([`885a858`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/885a8588d8ffa749ae47e4b0ac5f95a0ba7f4cec))
+
+### 🔄 CI and release
+
+- Move the Codeberg mirror into a nu script and update lockfiles ([`5f37569`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/5f37569fc74e4ad32114061a05a041390c766eb2))
+- Skip the Git LFS pre-push check when mirroring to Codeberg ([`1a8ee9e`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/1a8ee9e34a2bc2e01b5cd988b64a4507ddc3458e))
+- Mirror the default branch and tags to Codeberg ([`c383c43`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/c383c4375ef6f41a0e99b60509603d896166db66))
+
 ## [0.2.0](https://github.com/sorinirimies/uniffi-bindgen-lua/compare/v0.1.2...v0.2.0) — 2026-11-26
 
 ### ⚠️ Breaking changes
