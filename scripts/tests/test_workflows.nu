@@ -1,7 +1,7 @@
 #!/usr/bin/env nu
 # ── uniffi-bindgen-lua · test_workflows.nu ────────────────────────────────────
 # GitHub and Gitea run the same CI: every workflow exists on both hosts (except
-# GitHub's Dependabot auto-merge and Gitea's actions-update, its Dependabot
+# GitHub's Dependabot auto-merge, its Codeberg mirror and Gitea's actions-update, its Dependabot
 # stand-in), the nightlies keep their schedules, the justfile can start each
 # nightly on demand, and all scripting is Nushell.
 
@@ -27,7 +27,7 @@ const NIGHTLIES = [[file github gitea];
     ["fuzz.yml" "0 4 * * *" "0 4 * * *"]]
 
 def "test workflows: both hosts have the same workflows" [] {
-    let gh = (workflows ".github" | where $it != "auto-merge.yml")
+    let gh = (workflows ".github" | where $it not-in ["auto-merge.yml" "mirror-codeberg.yml"])
     assert equal $gh (workflows ".gitea" | where $it != "actions-update.yml")
 }
 
