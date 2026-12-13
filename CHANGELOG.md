@@ -4,6 +4,19 @@ All notable changes to this project are documented here. It is generated from
 [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org) — do not edit it by hand.
 
+## [0.2.2](https://github.com/sorinirimies/uniffi-bindgen-lua/compare/v0.2.1...v0.2.2) — 2026-12-13
+
+### 📦 Dependencies
+
+- Nightly cargo update 2026-12-12 ([`819a0d5`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/819a0d524ae20bf8db1f78ea78237caf1f66744f))
+- Nightly cargo update 2026-12-11 ([`28b615c`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/28b615c293e6ba045d8295f159867602d9880205))
+- Nightly cargo update 2026-12-10 ([`1e7998e`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/1e7998ef6f211536dd7ff6a9514bd7ad0de394c4))
+- Nightly cargo update 2026-12-09 ([`db46c37`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/db46c37a4d061c84781d2eed631c5911280ac657))
+
+### 🔧 Chores
+
+- **license:** Dual license under MIT OR Apache-2.0 ([`0a1d74d`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/0a1d74d3c94acd1162d89d71b1a15dc59d260cb1))
+
 ## [0.2.1](https://github.com/sorinirimies/uniffi-bindgen-lua/compare/v0.2.0...v0.2.1) — 2026-12-07
 
 ### 📦 Dependencies
