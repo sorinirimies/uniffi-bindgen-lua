@@ -4,6 +4,20 @@ All notable changes to this project are documented here. It is generated from
 [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org) — do not edit it by hand.
 
+## [0.2.3](https://github.com/sorinirimies/uniffi-bindgen-lua/compare/v0.2.2...v0.2.3) — 2026-12-26
+
+### 📦 Dependencies
+
+- Nightly cargo update 2026-12-26 ([`9e1f0ae`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/9e1f0aef66f983b5a8574c790b2177def469ecfb))
+- Nightly cargo update 2026-12-25 ([`01abce0`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/01abce024b5810acc28ca053e9b646a78044a399))
+- Nightly cargo update 2026-12-24 ([`01dac95`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/01dac9550ebc0c1f3c733c94f50b1c9b89b20bdc))
+- Nightly cargo update 2026-12-23 ([`87e0aec`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/87e0aecdd447eb7c7325f3da9a17383ff7751f83))
+- Nightly cargo update 2026-12-22 ([`955ec43`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/955ec43aff35483dfe4f66782ab362150175d2e9))
+- Nightly cargo update 2026-12-20 ([`5e94aac`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/5e94aacab5f6f5abb220d848bda371812bd5a03a))
+- Nightly cargo update 2026-12-19 ([`32f0b81`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/32f0b819c67fce24a6a58cd4db3f460cbe1ad983))
+- Nightly cargo update 2026-12-16 ([`c7fc96c`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/c7fc96c9654cf300fe2e57a3293482b1496f39fa))
+- Nightly cargo update 2026-12-14 ([`a2638a1`](https://github.com/sorinirimies/uniffi-bindgen-lua/commit/a2638a18be74b86defdb3cc916552091edeb2d2d))
+
 ## [0.2.2](https://github.com/sorinirimies/uniffi-bindgen-lua/compare/v0.2.1...v0.2.2) — 2026-12-13
 
 ### 📦 Dependencies
